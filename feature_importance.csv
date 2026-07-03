@@ -1,0 +1,28 @@
+feature,importance
+num__kills,6.29301322699317
+num__accuracy_percent,3.3164992632306087
+num__deaths,2.4766912571932354
+num__fatigue_index,2.320169017250236
+num__assists,2.309227706359667
+cat__map_played_Neon City,0.3058094880655878
+cat__team_name_Team Nova,0.30482936245480075
+cat__match_type_Qualifier,0.2510447598009773
+cat__player_role_Flex,0.19866840703161304
+cat__player_role_IGL,0.1972733282770602
+cat__team_name_Team Alpha,0.18448600709105617
+cat__map_played_Frozen Base,0.1791917523884827
+cat__team_name_CyberX,0.17788015214719535
+cat__player_role_Support,0.17686622649319272
+cat__player_role_Entry Fragger,0.16666538802781594
+cat__match_type_Semi-Final,0.14411224206053255
+cat__map_played_Skyline,0.13734313064021755
+cat__match_type_Group Stage,0.12927865899554208
+num__reaction_time_ms,0.0956230797875027
+cat__team_name_Red Vortex,0.09358760327912467
+cat__match_type_Final,0.05097462024077365
+cat__map_played_Dust Arena,0.05010233423878388
+cat__player_role_Sniper,0.03560420486248122
+cat__match_type_Playoff,0.018571643096734335
+cat__team_name_Titan Esports,0.017988709785939357
+cat__map_played_Desert Storm,0.0078231828067396
+cat__team_name_Phantom Squad,0.006839394199203314

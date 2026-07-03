@@ -1,0 +1,8 @@
+Tu entrega se realizó correctamente. successful!
+Curso: 2026_1_PM_FMY0100_24489350_PCT, FUNDAMENTOS DE MACHINE LEARNING_001D
+Evaluación: Evaluación Parcial 4: Modelos de Clasificación (25%)
+
+Fecha de entrega: 3/7/26 16:22 (UTC-4) (Late)
+Tamaño de entrega: undefined
+Remitente: BASTIAN JOSUE DELGADO SALINAS
+Número de confirmación: fe44421af0564176af8f15d71e756804
